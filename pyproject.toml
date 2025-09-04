@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "ascii-renderer"
+version = "0.1.0"
+description = "A terminal-based diagram creation tool with vim-like keybindings"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+windows-curses = {version = "^2.3.2", platform = "win32"}
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api" 
